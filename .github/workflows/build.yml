@@ -1,4 +1,4 @@
-herename: Auto Unzip & Publish App
+name: Auto Unzip & Publish App
 
 on:
   push:
